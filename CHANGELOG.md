@@ -1,5 +1,23 @@
 # 更新日志 / Changelog
 
+## v0.4.3.2 (2027-01-01)
+
+### 简体中文
+- **通用插件原生化与包体积瘦身**：
+  - 对外发行包精简为仅包含 **测速（`u60-speedtest`）** 与 **健康报告（`u60-health`）** 两个掌穹原生通用插件（`0.6.1`），安装包体积大幅缩小、结构更纯净；
+  - 新机安装时自动预装并启动这两个通用插件，直接向掌穹小屏注册插件页卡片；
+  - 已安装旧版设备的用户升级至 `0.4.3.2` 后，会自动将通用插件升级至掌穹原生版并热重载小屏插件页。
+- **授权策略统一**：激活策略统一为一码一机（不支持换绑）。
+
+### English
+- **Native General Plugins & Leaner Package**:
+  - Streamlined the public release to bundle only the two native ZhangQiong general plugins (`0.6.1`): **Speed Test (`u60-speedtest`)** and **Health Report (`u60-health`)**, significantly reducing archive size;
+  - Automatically pre-installs both general plugins and registers their touch-screen plugin cards on fresh installs;
+  - Existing devices upgrading to `0.4.3.2` automatically migrate these plugins to the native ZhangQiong paths and hot-reload the screen plugin hub.
+- **Licensing**: Unified to one activation code per device (non-transferable).
+
+---
+
 ## v0.4.3.1 (2027-01-01)
 
 ### 简体中文
