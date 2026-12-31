@@ -1,13 +1,13 @@
 <div align="center">
   <img src="assets/logo.svg" width="88" height="88" alt="ZhangQiong Logo" />
-  <h1>ZhangQiong (掌穹)</h1>
+  <h1>ZhangQiong (MU5250) · 掌穹</h1>
   <p><strong>Modern Touch UI, Web Dashboard &amp; One-Click Installer for ZTE U60 Pro (MU5250)</strong></p>
 
   <p>
     <a href="https://u60.umdsgs.com">🌐 Official Site &amp; Live Demo</a> ·
-    <a href="https://github.com/lele2580/zhangqiong/releases">📦 Releases</a> ·
+    <a href="https://github.com/lele2580/zhangqiong-MU5250/releases">📦 Releases</a> ·
     <a href="CHANGELOG.md">📝 Changelog</a> ·
-    <a href="https://github.com/lele2580/zhangqiong/issues">💬 Issues</a>
+    <a href="https://github.com/lele2580/zhangqiong-MU5250/issues">💬 Issues</a>
   </p>
 
   <p>
@@ -17,7 +17,7 @@
 
 ---
 
-> **Note**: This repository hosts official documentation, release notes, issue tracking, and signed installer downloads for ZhangQiong. Source code is currently closed; please download binaries exclusively from [u60.umdsgs.com](https://u60.umdsgs.com) or [GitHub Releases](https://github.com/lele2580/zhangqiong/releases).
+> **Note**: This repository hosts official documentation, release notes, issue tracking, and signed installer downloads for ZhangQiong. Source code is currently closed; please download binaries exclusively from [u60.umdsgs.com](https://u60.umdsgs.com) or [GitHub Releases](https://github.com/lele2580/zhangqiong-MU5250/releases).
 
 ## Highlights
 
@@ -29,7 +29,7 @@
 
 ## Downloads
 
-Get the latest installer from **[GitHub Releases](https://github.com/lele2580/zhangqiong/releases)**:
+Get the latest installer from **[GitHub Releases](https://github.com/lele2580/zhangqiong-MU5250/releases)**:
 
 - **macOS (Apple Silicon & Intel Universal)**: `zhangqiong-0.4.3.1-mac.zip`
 - **Windows (x64)**: `zhangqiong-0.4.3.1-windows.zip`
@@ -51,7 +51,7 @@ Get-FileHash .\zhangqiong-0.4.3.1-windows.zip -Algorithm SHA256
 
 ## Trial, Privacy & Legal
 
-- **7-Day Free Trial**: Full features unlocked upon first online connection. After expiration, internet, Wi-Fi, SMS, battery care, data ledger, installed plugins, and security updates continue working normally. Activation unlocks feature updates and plugin updates.
+- **7-Day Free Trial**: Full features unlocked upon first online connection. After expiration, internet, Wi-Fi, SMS, battery care, data ledger, installed plugins, and security updates continue working normally. Activation unlocks feature updates and plugin updates (one license per device, non-transferable).
 - **Privacy**: Only a one-way hashed device identifier and software version are transmitted for trial/activation. IMEI, phone numbers, and SMS messages are never collected.
 - **Third-Party Licenses**: See [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md).
 - **Disclaimer**: Independent personal project; not affiliated with ZTE Corporation.
