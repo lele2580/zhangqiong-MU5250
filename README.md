@@ -104,6 +104,13 @@
 
 ---
 
+### 维护与协作
+
+- 项目维护者 [lele2580](https://github.com/lele2580)
+- AI 协作助手 Claude、Gemini、GPT
+
+---
+
 <a id="english"></a>
 
 ## English
@@ -170,3 +177,8 @@ Download the latest release from **[GitHub Releases](https://github.com/lele2580
 ### Disclaimer
 
 ZhangQiong is an independent personal project and is not affiliated with or endorsed by ZTE Corporation. Although extensive rollback and backup safeguards are built in, modifying router software always carries inherent risk — please keep your original configuration backup safe.
+
+### Maintenance and credits
+
+- Project maintainer [lele2580](https://github.com/lele2580)
+- AI assistance from Claude, Gemini, and GPT

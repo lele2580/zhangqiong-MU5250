@@ -73,3 +73,8 @@ Get-FileHash .\zhangqiong-0.4.3.2-windows.zip -Algorithm SHA256
 - **Privacy**: Only a one-way hashed device identifier and software version are transmitted for trial/activation. IMEI, phone numbers, and SMS messages are never collected.
 - **Third-Party Licenses**: See [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md).
 - **Disclaimer**: Independent personal project; not affiliated with ZTE Corporation.
+
+## Maintenance and credits
+
+- Project maintainer [lele2580](https://github.com/lele2580)
+- AI assistance from Claude, Gemini, and GPT
