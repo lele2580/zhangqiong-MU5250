@@ -21,9 +21,19 @@
 
 ## 30-second walkthrough
 
-See the U60 Pro touch UI and web dashboard in action. The demo covers brightness, connection diagnostics, QR-code Wi-Fi sharing, guest Wi-Fi, connected devices, and the live speed ring. Narration and subtitles are in Mandarin Chinese.
+See the U60 Pro touch UI and web dashboard in action. The demo covers brightness, connection diagnostics, QR-code Wi-Fi sharing, guest Wi-Fi, connected devices, and the live speed ring. The video has Mandarin narration and Simplified Chinese subtitles.
 
-[Landscape video](assets/demo/zhangqiong-demo-landscape.mp4) · [Portrait video](assets/demo/zhangqiong-demo-portrait.mp4) · [Interface screenshots](README.md#界面展示)
+[Landscape video](assets/demo/zhangqiong-demo-landscape.mp4) · [Portrait video](assets/demo/zhangqiong-demo-portrait.mp4) · [Full feature gallery](docs/showcase.md)
+
+## Interface gallery
+
+| Device touch screen | Desktop and mobile web dashboard |
+| --- | --- |
+| [![Home screen, Control Center, and lock screen](assets/showcase/screen-home.jpg)](docs/showcase.md#机身触控小屏) | [![Desktop and mobile dashboard](assets/showcase/web-overview.jpg)](docs/showcase.md#电脑和手机网页面板) |
+| **Wi-Fi and connection diagnostics** | **macOS and Windows installer** |
+| [![Connection diagnostics, QR sharing, and guest Wi-Fi](assets/showcase/screen-network.jpg)](docs/showcase.md#联网与排障) | [![Installer device checks and installation options](assets/showcase/installer-check.jpg)](docs/showcase.md#macos-和-windows-安装器) |
+
+[More screenshots, including themes, battery care, maintenance, speed tests, and health reports](docs/showcase.md)
 
 ## Highlights
 
@@ -32,6 +42,8 @@ See the U60 Pro touch UI and web dashboard in action. The demo covers brightness
 - **Non-Destructive A/B Slot In-Place Install**: Never flashes read-only partitions. Automatically backs up and disables silent vendor OTA updates, deploys an Ed25519-only Wi-Fi Rescue SSH channel (`:2222`), and begins with a 10-minute safe trial before persisting.
 - **Offline Package + Cloud Update Checker & Lossless Upgrade**: Ships with a signed offline package, automatically checks for newer signed cloud versions, and upgrades existing devices losslessly with a 60-second health check and automatic rollback on failure.
 - **Rich Router Experience**: 4 glassmorphic themes with translucency tuning, 5G/4G band locking, carrier & RSRP/RSRQ/SINR telemetry, connection diagnostics, low-latency QoS, 40–60% battery bypass care, SMS OTP copy & optional forwarding, and monthly data ledger.
+
+- **Bundled Plugins**. The public package includes Speed Test and Health Report. Use the touch screen or the plugins’ web panels to check speeds and review device health events.
 
 ## Downloads
 

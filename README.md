@@ -33,7 +33,7 @@
 
 ### 30 秒上手演示
 
-掌穹是为中兴 U60 Pro（MU5250）设计的触控小屏和网页管理面板。跟着中文旁白看一遍日常操作：查看网速和流量、下拉调亮度、诊断连接、扫码联网、开启访客网络，再试试用圆环显示实时网速。
+掌穹是为中兴 U60 Pro（MU5250）设计的触控小屏和网页管理面板。跟着中文旁白看一遍日常操作。你可以查看网速和流量、下拉调亮度、诊断连接、扫码联网、开启访客网络，也可以试试用圆环显示实时网速。
 
 [![掌穹系统演示封面，点击打开横版视频](assets/demo/cover.jpg)](assets/demo/zhangqiong-demo-landscape.mp4)
 
@@ -41,19 +41,23 @@
 
 ### 界面展示
 
-| 控制中心 | 稳网诊断 |
+[查看完整功能与图集](docs/showcase.md)
+
+| 机身触控小屏 | 电脑与手机网页面板 |
 | --- | --- |
-| [![控制中心的亮度滑块](assets/demo/control-center.jpg)](assets/demo/control-center.jpg) | [![终端、热点和基站的连接状态](assets/demo/connection-diagnostics.jpg)](assets/demo/connection-diagnostics.jpg) |
-| **电脑与手机网页面板** | **四套主题** |
-| [![在电脑和手机上查看在线设备](assets/demo/connected-devices.jpg)](assets/demo/connected-devices.jpg) | [![极光、圆环、晨光与素夜主题](assets/demo/themes.jpg)](assets/demo/themes.jpg) |
+| [![小屏首页、控制中心和锁屏](assets/showcase/screen-home.jpg)](docs/showcase.md#机身触控小屏) | [![电脑和手机网页面板](assets/showcase/web-overview.jpg)](docs/showcase.md#电脑和手机网页面板) |
+| **Wi-Fi 与稳网诊断** | **macOS / Windows 安装器** |
+| [![稳网诊断、扫码连网和访客网络](assets/showcase/screen-network.jpg)](docs/showcase.md#联网与排障) | [![安装器设备体检和安装选项](assets/showcase/installer-check.jpg)](docs/showcase.md#macos-和-windows-安装器) |
 
 ### 核心特性
 
-#### 1. 统一的触控小屏与网页面板
-- **四套高质感主题与通透度调节**：小屏与 `192.168.0.1` 电脑/手机网页面板视觉统一、实时联动切换，配套定制开机动画与关机充电画面。
-- **蜂窝与网络控制**：5G/4G 频段锁定、NR/LTE 载波与信号参数（RSRP/RSRQ/SINR）实时监控、稳网分段诊断、三档低延迟 / 吞吐优化。
-- **供电与电池养护**：40–60% 电池养护直供模式、充电宝反向供电切换、USB 模式与温度状态监控。
-- **短信与流量账本**：验证码一键复制、短信转发（支持 Telegram / Bark / 企业微信 / 飞书等，默认关闭）、月度流量限额与定日清零。
+#### 1. 机身小屏、网页面板与配套插件
+
+- **触控小屏**。首页显示网速、流量、电量和在线设备，下拉控制中心可以调亮度。提供极光、圆环、晨光、素夜四套主题，支持通透度调节、双击亮屏，以及定制的开机与关机充电画面。
+- **电脑与手机网页面板**。查看实时速率、蜂窝信号、网络拓扑和在线设备，管理 Wi-Fi、客户端和短信。主题与机身小屏同步。
+- **网络管理**。支持二维码配网、访客网络、终端到基站的分段诊断、5G / 4G 频段设置和三档网络优化。
+- **电池、流量与短信**。提供 40–60% 电池养护直供、反向供电、USB 模式和温度查看。可设置流量限额和定日清零，也能复制短信验证码或开启可选的短信转发。
+- **预装插件**。公开版内置测速和健康报告，分别用于测上下行与延迟、查看设备体检及异常记录。
 
 #### 2. 安全、可逆的全新原厂机一键安装器（v2.0）
 - **支持全新原厂 U60 Pro（MU5250）**：自动兼容较早固件免重启直开 USB 调试，以及较新固件的原厂加密配置备份 → 本地离线校验注入 → 用户二次确认 → 恢复重启全流程，并自动在电脑本地留存未改动的原始原厂配置备份供随时下载。
@@ -113,9 +117,9 @@
 
 ### 30-second walkthrough
 
-See the U60 Pro touch UI and web dashboard in action. The demo covers brightness, connection diagnostics, QR-code Wi-Fi sharing, guest Wi-Fi, connected devices, and the live speed ring. Narration and subtitles are in Mandarin Chinese.
+See the U60 Pro touch UI and web dashboard in action. The demo covers brightness, connection diagnostics, QR-code Wi-Fi sharing, guest Wi-Fi, connected devices, and the live speed ring. The video has Mandarin narration and Simplified Chinese subtitles.
 
-[Landscape video](assets/demo/zhangqiong-demo-landscape.mp4) · [Portrait video](assets/demo/zhangqiong-demo-portrait.mp4) · [Interface screenshots](README.md#界面展示)
+[Landscape video](assets/demo/zhangqiong-demo-landscape.mp4) · [Portrait video](assets/demo/zhangqiong-demo-portrait.mp4) · [Full feature gallery](docs/showcase.md)
 
 ### Key Features
 
