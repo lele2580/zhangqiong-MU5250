@@ -1,14 +1,14 @@
 <div align="center">
   <img src="assets/logo.svg" width="88" height="88" alt="ZhangQiong Logo" />
-  <h1>掌穹 · ZhangQiong</h1>
+  <h1>掌穹 · ZhangQiong (MU5250)</h1>
   <p><strong>中兴 U60 Pro（MU5250）新一代触控小屏、网页面板与全套一键安装器</strong></p>
   <p><strong>Modern Touch UI, Web Dashboard &amp; One-Click Installer for ZTE U60 Pro (MU5250)</strong></p>
 
   <p>
     <a href="https://u60.umdsgs.com">🌐 官网与在线样机 / Live Demo</a> ·
-    <a href="https://github.com/lele2580/zhangqiong/releases">📦 下载安装器 / Downloads</a> ·
+    <a href="https://github.com/lele2580/zhangqiong-MU5250/releases">📦 下载安装器 / Downloads</a> ·
     <a href="CHANGELOG.md">📝 更新日志 / Changelog</a> ·
-    <a href="https://github.com/lele2580/zhangqiong/issues">💬 反馈与建议 / Issues</a>
+    <a href="https://github.com/lele2580/zhangqiong-MU5250/issues">💬 反馈与建议 / Issues</a>
   </p>
 
   <p>
@@ -18,7 +18,7 @@
 
 ---
 
-> **说明 / Note**：本仓库用于发布掌穹的官方文档、版本更新日志、问题反馈与官方安装器发行包（Releases）。掌穹核心源码暂未公开，所有安装包均经过数字签名校验，请仅从 [官网](https://u60.umdsgs.com) 或本仓库 [Releases](https://github.com/lele2580/zhangqiong/releases) 获取。
+> **说明 / Note**：本仓库用于发布掌穹的官方文档、版本更新日志、问题反馈与官方安装器发行包（Releases）。掌穹核心源码暂未公开，所有安装包均经过数字签名校验，请仅从 [官网](https://u60.umdsgs.com) 或本仓库 [Releases](https://github.com/lele2580/zhangqiong-MU5250/releases) 获取。
 
 ---
 
@@ -49,7 +49,7 @@
 
 ### 下载与安装
 
-前往 **[Releases 页面](https://github.com/lele2580/zhangqiong/releases)** 或 **[掌穹官网](https://u60.umdsgs.com)** 下载对应平台的最新版本：
+前往 **[Releases 页面](https://github.com/lele2580/zhangqiong-MU5250/releases)** 或 **[掌穹官网](https://u60.umdsgs.com)** 下载对应平台的最新版本：
 
 | 平台 | 文件名 | 说明 |
 | --- | --- | --- |
@@ -70,7 +70,7 @@
 
 - **免费试用 7 天**：设备首次联网后开始计算，试用期内所有功能全部开放。
 - **试用到期后仍可永久正常使用**：上网、Wi-Fi、短信、供电养护、温控、流量账本、已安装插件以及安全更新均不受影响。
-- **激活后解锁**：后续功能更新与插件在线更新（一码一机，支持每 30 天换绑一次）。
+- **激活后解锁**：后续功能更新与插件在线更新（一个激活码仅绑定一台设备，不支持换绑）。
 
 ### 隐私与安全承诺
 
@@ -113,7 +113,7 @@
 
 ### Download & Quick Start
 
-Download the latest release from **[GitHub Releases](https://github.com/lele2580/zhangqiong/releases)** or the **[Official Website](https://u60.umdsgs.com)**:
+Download the latest release from **[GitHub Releases](https://github.com/lele2580/zhangqiong-MU5250/releases)** or the **[Official Website](https://u60.umdsgs.com)**:
 
 | Platform | Package | Usage |
 | --- | --- | --- |
@@ -134,7 +134,7 @@ Download the latest release from **[GitHub Releases](https://github.com/lele2580
 
 - **7-Day Free Trial**: Starts automatically when the device first goes online, with all features unlocked.
 - **After Trial Expiration**: Core connectivity, Wi-Fi, SMS, battery care, thermal control, data ledger, already-installed plugins, and security updates continue to work indefinitely.
-- **Activation Unlocks**: Feature updates and online plugin updates (one license per device; transferable once every 30 days).
+- **Activation Unlocks**: Feature updates and online plugin updates (one license per device, non-transferable).
 
 ### Privacy & Notices
 
