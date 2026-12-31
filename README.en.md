@@ -19,6 +19,12 @@
 
 > **Note**: This repository hosts official documentation, release notes, issue tracking, and signed installer downloads for ZhangQiong. Source code is currently closed; please download binaries exclusively from [u60.umdsgs.com](https://u60.umdsgs.com) or [GitHub Releases](https://github.com/lele2580/zhangqiong-MU5250/releases).
 
+## 30-second walkthrough
+
+See the U60 Pro touch UI and web dashboard in action. The demo covers brightness, connection diagnostics, QR-code Wi-Fi sharing, guest Wi-Fi, connected devices, and the live speed ring. Narration and subtitles are in Mandarin Chinese.
+
+[Landscape video](assets/demo/zhangqiong-demo-landscape.mp4) · [Portrait video](assets/demo/zhangqiong-demo-portrait.mp4) · [Interface screenshots](README.md#界面展示)
+
 ## Highlights
 
 - **Interactive Live Demo**: Preview the touch screen and responsive web panels directly at [https://u60.umdsgs.com](https://u60.umdsgs.com).

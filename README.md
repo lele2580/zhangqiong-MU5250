@@ -31,6 +31,22 @@
 - **在线互动样机**：无需安装，直接访问 [https://u60.umdsgs.com](https://u60.umdsgs.com) 即可在浏览器中点按体验小屏与网页界面。
 - **开箱即用**：安装器内置官方跨平台 ADB 工具与已签名的离线刷机包，全新原厂 U60 Pro 插线即可按向导完成开启调试、设备体检、安全试用与一键安装。
 
+### 30 秒上手演示
+
+掌穹是为中兴 U60 Pro（MU5250）设计的触控小屏和网页管理面板。跟着中文旁白看一遍日常操作：查看网速和流量、下拉调亮度、诊断连接、扫码联网、开启访客网络，再试试用圆环显示实时网速。
+
+[![掌穹系统演示封面，点击打开横版视频](assets/demo/cover.jpg)](assets/demo/zhangqiong-demo-landscape.mp4)
+
+[横版视频 · 16∶9](assets/demo/zhangqiong-demo-landscape.mp4) · [竖版视频 · 9∶16](assets/demo/zhangqiong-demo-portrait.mp4)
+
+### 界面展示
+
+| 控制中心 | 稳网诊断 |
+| --- | --- |
+| [![控制中心的亮度滑块](assets/demo/control-center.jpg)](assets/demo/control-center.jpg) | [![终端、热点和基站的连接状态](assets/demo/connection-diagnostics.jpg)](assets/demo/connection-diagnostics.jpg) |
+| **电脑与手机网页面板** | **四套主题** |
+| [![在电脑和手机上查看在线设备](assets/demo/connected-devices.jpg)](assets/demo/connected-devices.jpg) | [![极光、圆环、晨光与素夜主题](assets/demo/themes.jpg)](assets/demo/themes.jpg) |
+
 ### 核心特性
 
 #### 1. 统一的触控小屏与网页面板
@@ -94,6 +110,12 @@
 
 - **Interactive Web Demo**: Try both the touch screen UI and desktop/mobile web panels directly in your browser at **[https://u60.umdsgs.com](https://u60.umdsgs.com)**.
 - **Works Out of the Box**: The desktop installer bundles official cross-platform ADB binaries and a signed offline firmware package — supporting both **brand-new stock U60 Pro units** and **lossless in-place upgrades** for existing installations.
+
+### 30-second walkthrough
+
+See the U60 Pro touch UI and web dashboard in action. The demo covers brightness, connection diagnostics, QR-code Wi-Fi sharing, guest Wi-Fi, connected devices, and the live speed ring. Narration and subtitles are in Mandarin Chinese.
+
+[Landscape video](assets/demo/zhangqiong-demo-landscape.mp4) · [Portrait video](assets/demo/zhangqiong-demo-portrait.mp4) · [Interface screenshots](README.md#界面展示)
 
 ### Key Features
 
