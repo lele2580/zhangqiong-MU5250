@@ -35,18 +35,18 @@
 
 掌穹是为中兴 U60 Pro（MU5250）设计的触控小屏和网页管理面板。跟着中文旁白看一遍日常操作。你可以查看网速和流量、下拉调亮度、诊断连接、扫码联网、开启访客网络，也可以试试用圆环显示实时网速。
 
-[![掌穹系统演示封面，点击打开横版视频](assets/demo/cover.jpg)](assets/demo/zhangqiong-demo-landscape.mp4)
+[![掌穹系统演示封面，点击打开视频文件页](assets/demo/cover.jpg)](assets/demo/zhangqiong-demo-landscape.mp4)
 
-[横版视频 · 16∶9](assets/demo/zhangqiong-demo-landscape.mp4) · [竖版视频 · 9∶16](assets/demo/zhangqiong-demo-portrait.mp4)
+[下载横版 · 16∶9](assets/demo/zhangqiong-demo-landscape.mp4?raw=true) · [下载竖版 · 9∶16](assets/demo/zhangqiong-demo-portrait.mp4?raw=true)
 
 ### 界面展示
 
 [查看完整功能与图集](docs/showcase.md)
 
-| 机身触控小屏 | 电脑与手机网页面板 |
+| 机身小屏 | 网页面板 |
 | --- | --- |
 | [![小屏首页、控制中心和锁屏](assets/showcase/screen-home.jpg)](docs/showcase.md#机身触控小屏) | [![电脑和手机网页面板](assets/showcase/web-overview.jpg)](docs/showcase.md#电脑和手机网页面板) |
-| **Wi-Fi 与稳网诊断** | **macOS / Windows 安装器** |
+| **联网诊断** | **电脑安装器** |
 | [![稳网诊断、扫码连网和访客网络](assets/showcase/screen-network.jpg)](docs/showcase.md#联网与排障) | [![安装器设备体检和安装选项](assets/showcase/installer-check.jpg)](docs/showcase.md#macos-和-windows-安装器) |
 
 ### 核心特性
@@ -126,7 +126,7 @@
 
 See the U60 Pro touch UI and web dashboard in action. The demo covers brightness, connection diagnostics, QR-code Wi-Fi sharing, guest Wi-Fi, connected devices, and the live speed ring. The video has Mandarin narration and Simplified Chinese subtitles.
 
-[Landscape video](assets/demo/zhangqiong-demo-landscape.mp4) · [Portrait video](assets/demo/zhangqiong-demo-portrait.mp4) · [Full feature gallery](docs/showcase.md)
+[Download landscape video](assets/demo/zhangqiong-demo-landscape.mp4?raw=true) · [Download portrait video](assets/demo/zhangqiong-demo-portrait.mp4?raw=true) · [Full feature gallery](docs/showcase.md)
 
 ### Key Features
 

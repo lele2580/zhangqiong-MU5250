@@ -23,14 +23,14 @@
 
 See the U60 Pro touch UI and web dashboard in action. The demo covers brightness, connection diagnostics, QR-code Wi-Fi sharing, guest Wi-Fi, connected devices, and the live speed ring. The video has Mandarin narration and Simplified Chinese subtitles.
 
-[Landscape video](assets/demo/zhangqiong-demo-landscape.mp4) · [Portrait video](assets/demo/zhangqiong-demo-portrait.mp4) · [Full feature gallery](docs/showcase.md)
+[Download landscape video](assets/demo/zhangqiong-demo-landscape.mp4?raw=true) · [Download portrait video](assets/demo/zhangqiong-demo-portrait.mp4?raw=true) · [Full feature gallery](docs/showcase.md)
 
 ## Interface gallery
 
-| Device touch screen | Desktop and mobile web dashboard |
+| Touch screen | Web dashboard |
 | --- | --- |
 | [![Home screen, Control Center, and lock screen](assets/showcase/screen-home.jpg)](docs/showcase.md#机身触控小屏) | [![Desktop and mobile dashboard](assets/showcase/web-overview.jpg)](docs/showcase.md#电脑和手机网页面板) |
-| **Wi-Fi and connection diagnostics** | **macOS and Windows installer** |
+| **Diagnostics** | **Installer** |
 | [![Connection diagnostics, QR sharing, and guest Wi-Fi](assets/showcase/screen-network.jpg)](docs/showcase.md#联网与排障) | [![Installer device checks and installation options](assets/showcase/installer-check.jpg)](docs/showcase.md#macos-和-windows-安装器) |
 
 [More screenshots, including themes, battery care, maintenance, speed tests, and health reports](docs/showcase.md)

@@ -2,7 +2,7 @@
 
 掌穹为中兴 U60 Pro（MU5250）提供机身触控小屏、电脑和手机网页面板，以及 macOS / Windows 安装器。本页以公开版 **0.4.3.2** 为范围。截图来自官网互动样机、安装器和插件的离线演示，界面里的网速、设备、短信和诊断记录为示例。
 
-[在线互动样机](https://u60.umdsgs.com) · [30 秒横版视频](../assets/demo/zhangqiong-demo-landscape.mp4) · [竖版视频](../assets/demo/zhangqiong-demo-portrait.mp4) · [下载安装器](https://github.com/lele2580/zhangqiong-MU5250/releases/latest)
+[在线互动样机](https://u60.umdsgs.com) · [下载 30 秒横版](../assets/demo/zhangqiong-demo-landscape.mp4?raw=true) · [下载竖版](../assets/demo/zhangqiong-demo-portrait.mp4?raw=true) · [下载安装器](https://github.com/lele2580/zhangqiong-MU5250/releases/latest)
 
 ## 机身触控小屏
 
