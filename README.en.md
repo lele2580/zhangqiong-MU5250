@@ -4,6 +4,11 @@
   <p><strong>Modern Touch UI, Web Dashboard &amp; One-Click Installer for ZTE U60 Pro (MU5250)</strong></p>
 
   <p>
+    <strong><a href="https://m.tb.cn/h.Qb4RhBZ?tk=riQt6tUPbfj">Buy an activation code on Xianyu (闲鱼)</a></strong><br />
+    New Year’s Day offer · CNY 29.99 for long-term updates and future access to the source code.
+  </p>
+
+  <p>
     <a href="https://u60.umdsgs.com">🌐 Official Site &amp; Live Demo</a> ·
     <a href="docs/showcase.md">🖼️ Interface Gallery</a> ·
     <a href="https://github.com/lele2580/zhangqiong-MU5250/releases">📦 Releases</a> ·
@@ -71,6 +76,7 @@ Get-FileHash .\zhangqiong-0.4.3.6-windows.zip -Algorithm SHA256
 ## Trial, Privacy & Legal
 
 - **7-Day Free Trial**: Full features unlocked upon first online connection. After expiration, internet, Wi-Fi, SMS, battery care, data ledger, installed plugins, and security updates continue working normally. Activation unlocks feature updates and plugin updates (one license per device, non-transferable).
+- [Buy an activation code on Xianyu (闲鱼)](https://m.tb.cn/h.Qb4RhBZ?tk=riQt6tUPbfj). New Year’s Day offer · CNY 29.99 for long-term updates and future access to the source code.
 - **Privacy**: Only a one-way hashed device identifier and software version are transmitted for trial/activation. IMEI, phone numbers, and SMS messages are never collected.
 - **Third-Party Licenses**: See [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md).
 - **Disclaimer**: Independent personal project; not affiliated with ZTE Corporation.

@@ -5,6 +5,11 @@
   <p><strong>Modern Touch UI, Web Dashboard &amp; One-Click Installer for ZTE U60 Pro (MU5250)</strong></p>
 
   <p>
+    <strong><a href="https://m.tb.cn/h.Qb4RhBZ?tk=riQt6tUPbfj">购买激活码</a>（闲鱼）</strong><br />
+    元旦特惠 29.99 享长期更新以及后续源码共享
+  </p>
+
+  <p>
     <a href="https://u60.umdsgs.com">🌐 官网与在线样机 / Live Demo</a> ·
     <a href="docs/showcase.md">🖼️ 界面图集 / Gallery</a> ·
     <a href="https://github.com/lele2580/zhangqiong-MU5250/releases">📦 下载安装器 / Downloads</a> ·
@@ -90,6 +95,7 @@
 - **免费试用 7 天**：设备首次联网后开始计算，试用期内所有功能全部开放。
 - **试用到期后仍可永久正常使用**：上网、Wi-Fi、短信、供电养护、温控、流量账本、已安装插件以及安全更新均不受影响。
 - **激活后解锁**：后续功能更新与插件在线更新（一个激活码仅绑定一台设备，不支持换绑）。
+- [购买激活码](https://m.tb.cn/h.Qb4RhBZ?tk=riQt6tUPbfj)（闲鱼） · 元旦特惠 29.99 享长期更新以及后续源码共享
 
 ### 隐私与安全承诺
 
@@ -158,6 +164,7 @@ Download the latest release from **[GitHub Releases](https://github.com/lele2580
 - **7-Day Free Trial**: Starts automatically when the device first goes online, with all features unlocked.
 - **After Trial Expiration**: Core connectivity, Wi-Fi, SMS, battery care, thermal control, data ledger, already-installed plugins, and security updates continue to work indefinitely.
 - **Activation Unlocks**: Feature updates and online plugin updates (one license per device, non-transferable).
+- [Buy an activation code on Xianyu (闲鱼)](https://m.tb.cn/h.Qb4RhBZ?tk=riQt6tUPbfj). New Year’s Day offer · CNY 29.99 for long-term updates and future access to the source code.
 
 ### Privacy & Notices
 
