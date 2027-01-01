@@ -1,5 +1,22 @@
 # 更新日志 / Changelog
 
+## v0.4.3.3 (2027-01-01)
+
+### 简体中文
+- **升级动画顺滑优化与双端统一**：
+  - 优化 `u60-bootsplash --update` 最短播放与「更新完成」停留时长，解决后台秒启导致升级动画一闪而过的问题，液体涨满与文字过渡更从容完整；
+  - 电脑端掌穹安装器一键无损升级现已同步触发同一套小屏「正在完成更新」动画；
+  - 预置动态通用「更多插件」入口（`u60-more`），自动发现后续安装的所有小屏插件；
+  - 放宽小屏交接等待上限，确保更新动画零黑屏无缝切回新版主界面。
+
+### English
+- **Smoother Update Animation & Installer Parity**:
+  - Added a smooth minimum playback duration and brief completion hold to `u60-bootsplash --update` so the glass-tube animation no longer flashes past when the backend starts quickly;
+  - Desktop installer lossless upgrades now trigger the same on-device "Finishing update" animation;
+  - Extended handoff grace time for a seamless zero-black-screen transition back into the new UI.
+
+---
+
 ## v0.4.3.2 (2027-01-01)
 
 ### 简体中文
