@@ -1,5 +1,31 @@
 # 更新日志 / Changelog
 
+## v0.4.3.4 (2027-01-01)
+
+### 简体中文
+- **小屏控制中心、状态栏、锁屏与密码键盘全面焕新**：
+  - 顶部下拉控制中心升级为亮度 + 通透度双垂直液柱滑块（支持液面图标与数字像素级反色双裁切）、2×2 网络快捷圆钮、4 项常用功能圆钮、语言与自动熄屏切换、短信通知预览以及统一虚化背景的玻璃胶囊电源菜单；
+  - 状态栏升级为电池内嵌电量数字双裁切高对比显示；锁屏升级为大号时钟 + 网络/电量摘要 + 短信/USB 通知卡片 + 上滑解锁；
+  - 优化极光 / 圆环 / 晨光 / 素夜四套主题主页布局、4 标签页（含插件）底栏拖动与控制页 Wi-Fi 快捷入口、扫码连网顶栏 Wi-Fi 快捷按钮；
+  - 网页与小屏支持通透度百分比精细双向同步，并向下兼容已有主题配置。
+- **小屏短信直接管理**：
+  - 后台放开小屏 `sms.delete` 权限，小屏短信列表支持**左滑露出红色删除按钮**，短信详情页新增底部**红色玻璃删除按钮**（均配备防误删二次确认弹窗）。
+- **配套插件小程序统一液态玻璃风格与返回键（`0.6.3`）**：
+  - 通用插件（`u60-speedtest`、`u60-health`、`u60-more`）升级至 `0.6.3`，全面适配 4 套主题液态玻璃背景、大圆角高光卡片，顶部统一新增 40×40 圆形玻璃 `<` 返回键与无缝顶栏融合；
+  - 修复 `u60-more` 动态发现插件卡片时的目录读取权限问题。
+
+### English
+- **Overhauled Control Center, Status Bar, Lock Screen & Keypad**:
+  - Upgraded the pull-down Control Center with dual vertical liquid-fill sliders for brightness and glass clarity (with pixel-accurate dual-clipped icon/text inversion), 2×2 network quick toggles, 4 utility buttons, language & sleep-timer tiles, compact SMS preview, and a unified blurred liquid-glass power menu;
+  - Upgraded the status bar with dual-clipped high-contrast in-battery percentage readout, and redesigned the lock screen with a bold clock, network/battery summary, notification cards, and swipe-up unlock;
+  - Refined all four themes (Aurora, Ring, Dawn, Ink), fixed 4-tab (including Plugins) dock tap/drag, added direct Wi-Fi settings access from both Control and QR Share, and enabled precise percentage glass-clarity sync between Web Console and screen.
+- **Direct On-Screen SMS Deletion**:
+  - Enabled `sms.delete` for the screen UI, adding swipe-left-to-delete on the SMS list and a glass Delete button on SMS detail (both safeguarded by confirmation dialogs).
+- **Unified Liquid-Glass Plugin Applets & Back Button (`0.6.3`)**:
+  - Upgraded bundled general plugins (`u60-speedtest`, `u60-health`, `u60-more`) to `0.6.3` with 4-theme liquid-glass backdrops, rounded rimmed cards, a unified 40×40 circular glass `<` back button, seamless status-bar blending, and fixed card directory permissions for dynamic plugin discovery.
+
+---
+
 ## v0.4.3.3 (2027-01-01)
 
 ### 简体中文
