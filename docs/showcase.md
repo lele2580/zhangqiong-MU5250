@@ -1,20 +1,22 @@
 # 掌穹功能与界面展示
 
-掌穹为中兴 U60 Pro（MU5250）提供机身触控小屏、电脑和手机网页面板，以及 macOS / Windows 安装器。本页以公开版 **0.4.3.2** 为范围。截图来自官网互动样机、安装器和插件的离线演示，界面里的网速、设备、短信和诊断记录为示例。
+掌穹为中兴 U60 Pro（MU5250）提供机身触控小屏、电脑和手机网页面板，以及 macOS / Windows 安装器。本页展示公开版 **0.4.3.6** 的界面。截图来自官网互动样机、安装器和插件的离线演示，界面里的网速、设备、短信和诊断记录为示例。
 
 [在线互动样机](https://u60.umdsgs.com) · [下载 30 秒横版](../assets/demo/zhangqiong-demo-landscape.mp4?raw=true) · [下载竖版](../assets/demo/zhangqiong-demo-portrait.mp4?raw=true) · [下载安装器](https://github.com/lele2580/zhangqiong-MU5250/releases/latest)
 
 ## 机身触控小屏
 
-在首页看上下行网速、本月流量、电量和在线设备。从顶部下拉进入控制中心，调亮度或切换常用设置。锁屏支持双击亮屏。极光、圆环、晨光、素夜四套主题可调通透度，圆环主题用环形进度显示实时下行速度。
+在首页看上下行网速、本月流量、电量和在线设备。从顶部下拉进入控制中心，调亮度或切换常用设置。可在控制中心开启双击亮屏。极光、圆环、晨光、素夜四套主题可调通透度，圆环主题用环形进度显示实时下行速度。
 
 [![机身小屏的首页、控制中心和锁屏](../assets/showcase/screen-home.jpg)](../assets/showcase/screen-home.jpg)
+
+[![快捷控制、数据漫游确认与 Wi-Fi NFC 设置](../assets/showcase/screen-controls.jpg)](../assets/showcase/screen-controls.jpg)
 
 [![极光、圆环、晨光和素夜四套主题的同屏对照](../assets/demo/themes.jpg)](../assets/demo/themes.jpg)
 
 ## 联网与排障
 
-- **分享 Wi-Fi**。选择 2.4 GHz 或 5 GHz，让朋友扫码连接。需要独立接入时，可以开启访客网络。
+- **分享 Wi-Fi**。选择 2.4 GHz 或 5 GHz，让朋友扫码连接。支持 NFC 的手机也可以通过 NFC 一碰连加入网络。需要独立接入时，可以开启访客网络。
 - **稳网诊断**。沿「终端 → 热点 → 基站」查看连接状态，定位问题出在哪一段。在蜂窝详情中查看 RSRP、RSRQ 和 SINR 等信号指标。
 - **网络调节**。按需设置 5G / 4G 制式与频段，或选择标准吞吐、智能自动、始终低延迟三种网络优化模式。
 

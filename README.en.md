@@ -5,6 +5,7 @@
 
   <p>
     <a href="https://u60.umdsgs.com">🌐 Official Site &amp; Live Demo</a> ·
+    <a href="docs/showcase.md">🖼️ Interface Gallery</a> ·
     <a href="https://github.com/lele2580/zhangqiong-MU5250/releases">📦 Releases</a> ·
     <a href="CHANGELOG.md">📝 Changelog</a> ·
     <a href="https://github.com/lele2580/zhangqiong-MU5250/issues">💬 Issues</a>
@@ -18,6 +19,24 @@
 ---
 
 > **Note**: This repository hosts official documentation, release notes, issue tracking, and signed installer downloads for ZhangQiong. Source code is currently closed; please download binaries exclusively from [u60.umdsgs.com](https://u60.umdsgs.com) or [GitHub Releases](https://github.com/lele2580/zhangqiong-MU5250/releases).
+
+## 30-second walkthrough
+
+See brightness controls, connection diagnostics, QR-code Wi-Fi sharing, guest Wi-Fi, connected devices, and the live speed ring. The video has Mandarin narration and Simplified Chinese subtitles.
+
+[![ZhangQiong walkthrough cover. Open the landscape video.](assets/demo/cover.jpg)](assets/demo/zhangqiong-demo-landscape.mp4)
+
+[Download landscape video · 16∶9](assets/demo/zhangqiong-demo-landscape.mp4?raw=true) · [Download portrait video · 9∶16](assets/demo/zhangqiong-demo-portrait.mp4?raw=true)
+
+## Interface gallery
+
+| Touch screen | Web dashboard |
+| --- | --- |
+| [![Home screen, Control Center, and lock screen](assets/showcase/screen-home.jpg)](docs/showcase.md#机身触控小屏) | [![Desktop and mobile dashboard](assets/showcase/web-overview.jpg)](docs/showcase.md#电脑和手机网页面板) |
+| **Diagnostics** | **Installer** |
+| [![Connection diagnostics, QR sharing, and guest Wi-Fi](assets/showcase/screen-network.jpg)](docs/showcase.md#联网与排障) | [![Installer device checks and installation options](assets/showcase/installer-check.jpg)](docs/showcase.md#macos-和-windows-安装器) |
+
+[More screenshots, including themes, battery care, maintenance, speed tests, and health reports](docs/showcase.md)
 
 ## Highlights
 

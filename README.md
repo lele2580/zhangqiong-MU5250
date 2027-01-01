@@ -6,6 +6,7 @@
 
   <p>
     <a href="https://u60.umdsgs.com">🌐 官网与在线样机 / Live Demo</a> ·
+    <a href="docs/showcase.md">🖼️ 界面图集 / Gallery</a> ·
     <a href="https://github.com/lele2580/zhangqiong-MU5250/releases">📦 下载安装器 / Downloads</a> ·
     <a href="CHANGELOG.md">📝 更新日志 / Changelog</a> ·
     <a href="https://github.com/lele2580/zhangqiong-MU5250/issues">💬 反馈与建议 / Issues</a>
@@ -30,6 +31,24 @@
 
 - **在线互动样机**：无需安装，直接访问 [https://u60.umdsgs.com](https://u60.umdsgs.com) 即可在浏览器中点按体验小屏与网页界面。
 - **开箱即用**：安装器内置官方跨平台 ADB 工具与已签名的离线刷机包，全新原厂 U60 Pro 插线即可按向导完成开启调试、设备体检、安全试用与一键安装。
+
+### 30 秒上手演示
+
+跟着中文旁白查看机身小屏和网页面板的日常操作，包括下拉调亮度、连接诊断、扫码联网、访客网络和圆环网速显示。
+
+[![掌穹界面演示封面，点击打开横版视频](assets/demo/cover.jpg)](assets/demo/zhangqiong-demo-landscape.mp4)
+
+[下载横版 · 16∶9](assets/demo/zhangqiong-demo-landscape.mp4?raw=true) · [下载竖版 · 9∶16](assets/demo/zhangqiong-demo-portrait.mp4?raw=true)
+
+### 界面展示
+
+[查看完整功能与图集](docs/showcase.md)
+
+| 机身小屏 | 网页面板 |
+| --- | --- |
+| [![小屏首页、控制中心和锁屏](assets/showcase/screen-home.jpg)](docs/showcase.md#机身触控小屏) | [![电脑和手机网页面板](assets/showcase/web-overview.jpg)](docs/showcase.md#电脑和手机网页面板) |
+| **联网诊断** | **电脑安装器** |
+| [![稳网诊断、扫码连网和访客网络](assets/showcase/screen-network.jpg)](docs/showcase.md#联网与排障) | [![安装器设备体检和安装选项](assets/showcase/installer-check.jpg)](docs/showcase.md#macos-和-windows-安装器) |
 
 ### 核心特性
 
@@ -94,6 +113,10 @@
 
 - **Interactive Web Demo**: Try both the touch screen UI and desktop/mobile web panels directly in your browser at **[https://u60.umdsgs.com](https://u60.umdsgs.com)**.
 - **Works Out of the Box**: The desktop installer bundles official cross-platform ADB binaries and a signed offline firmware package — supporting both **brand-new stock U60 Pro units** and **lossless in-place upgrades** for existing installations.
+
+### 30-second walkthrough
+
+[Download landscape video · 16∶9](assets/demo/zhangqiong-demo-landscape.mp4?raw=true) · [Download portrait video · 9∶16](assets/demo/zhangqiong-demo-portrait.mp4?raw=true) · [Full interface gallery](docs/showcase.md)
 
 ### Key Features
 
