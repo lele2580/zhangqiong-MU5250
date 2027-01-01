@@ -19,22 +19,6 @@
 
 > **Note**: This repository hosts official documentation, release notes, issue tracking, and signed installer downloads for ZhangQiong. Source code is currently closed; please download binaries exclusively from [u60.umdsgs.com](https://u60.umdsgs.com) or [GitHub Releases](https://github.com/lele2580/zhangqiong-MU5250/releases).
 
-## 30-second walkthrough
-
-See the U60 Pro touch UI and web dashboard in action. The demo covers brightness, connection diagnostics, QR-code Wi-Fi sharing, guest Wi-Fi, connected devices, and the live speed ring. The video has Mandarin narration and Simplified Chinese subtitles.
-
-[Download landscape video](assets/demo/zhangqiong-demo-landscape.mp4?raw=true) · [Download portrait video](assets/demo/zhangqiong-demo-portrait.mp4?raw=true) · [Full feature gallery](docs/showcase.md)
-
-## Interface gallery
-
-| Touch screen | Web dashboard |
-| --- | --- |
-| [![Home screen, Control Center, and lock screen](assets/showcase/screen-home.jpg)](docs/showcase.md#机身触控小屏) | [![Desktop and mobile dashboard](assets/showcase/web-overview.jpg)](docs/showcase.md#电脑和手机网页面板) |
-| **Diagnostics** | **Installer** |
-| [![Connection diagnostics, QR sharing, and guest Wi-Fi](assets/showcase/screen-network.jpg)](docs/showcase.md#联网与排障) | [![Installer device checks and installation options](assets/showcase/installer-check.jpg)](docs/showcase.md#macos-和-windows-安装器) |
-
-[More screenshots, including themes, battery care, maintenance, speed tests, and health reports](docs/showcase.md)
-
 ## Highlights
 
 - **Interactive Live Demo**: Preview the touch screen and responsive web panels directly at [https://u60.umdsgs.com](https://u60.umdsgs.com).
@@ -43,14 +27,12 @@ See the U60 Pro touch UI and web dashboard in action. The demo covers brightness
 - **Offline Package + Cloud Update Checker & Lossless Upgrade**: Ships with a signed offline package, automatically checks for newer signed cloud versions, and upgrades existing devices losslessly with a 60-second health check and automatic rollback on failure.
 - **Rich Router Experience**: 4 glassmorphic themes with translucency tuning, 5G/4G band locking, carrier & RSRP/RSRQ/SINR telemetry, connection diagnostics, low-latency QoS, 40–60% battery bypass care, SMS OTP copy & optional forwarding, and monthly data ledger.
 
-- **Bundled Plugins**. The public package includes Speed Test and Health Report. Use the touch screen or the plugins’ web panels to check speeds and review device health events.
-
 ## Downloads
 
 Get the latest installer from **[GitHub Releases](https://github.com/lele2580/zhangqiong-MU5250/releases)**:
 
-- **macOS (Apple Silicon & Intel Universal)**: `zhangqiong-0.4.3.2-mac.zip`
-- **Windows (x64)**: `zhangqiong-0.4.3.2-windows.zip`
+- **macOS (Apple Silicon & Intel Universal)**: `zhangqiong-0.4.3.3-mac.zip`
+- **Windows (x64)**: `zhangqiong-0.4.3.3-windows.zip`
 - **Integrity Checksums**: `SHA256SUMS`
 
 ### Verify Checksums
@@ -60,7 +42,7 @@ Get the latest installer from **[GitHub Releases](https://github.com/lele2580/zh
 shasum -a 256 -c SHA256SUMS
 
 # Windows (PowerShell)
-Get-FileHash .\zhangqiong-0.4.3.2-windows.zip -Algorithm SHA256
+Get-FileHash .\zhangqiong-0.4.3.3-windows.zip -Algorithm SHA256
 ```
 
 ### First-Run OS Prompts
@@ -73,8 +55,3 @@ Get-FileHash .\zhangqiong-0.4.3.2-windows.zip -Algorithm SHA256
 - **Privacy**: Only a one-way hashed device identifier and software version are transmitted for trial/activation. IMEI, phone numbers, and SMS messages are never collected.
 - **Third-Party Licenses**: See [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md).
 - **Disclaimer**: Independent personal project; not affiliated with ZTE Corporation.
-
-## Maintenance and credits
-
-- Project maintainer [lele2580](https://github.com/lele2580)
-- AI assistance from Claude, Gemini, and GPT
