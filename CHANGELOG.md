@@ -1,5 +1,35 @@
 # 更新日志 / Changelog
 
+## v0.4.3.6 (2027-01-01)
+
+### 简体中文
+- 小屏按收件 ID 提示新短信。新信到达时即使立即已读，或恰好有旧信被已读、删除，仍会显示通用横幅。
+- 收件箱打开时会刷新新收到的短信，即使短信计数没有变化。
+- 更换 NFC 一碰连、双击亮屏、数据漫游和语言图标。
+
+### English
+- The screen detects incoming SMS by message ID. The generic banner still appears if the new SMS is read right away or an older message is read or deleted at the same time.
+- The open inbox refreshes for new messages even when SMS counts stay the same.
+- Gave NFC Quick Connect, Double-tap to wake, Data Roaming and Language distinct icons.
+
+---
+
+## v0.4.3.5 (2027-01-01)
+
+### 简体中文
+- 小屏收件箱新增“全部已读”按钮，一键标记收件箱全部未读短信。
+- 新短信到达时屏幕顶部自动弹出通用提醒横幅（锁屏隐藏正文与验证码）。
+- 短信左滑与详情删除增加消息 ID 复核，避免列表刷新重排导致误删。
+- 子页与确认弹窗升级为从触点展开/收回的弹簧玻璃动效。
+
+### English
+- Added Mark All Read to the on-screen SMS inbox to clear all unread messages in one tap.
+- Added an automatic top notification banner for incoming SMS (hiding sender and content on the lock screen).
+- Verified SMS deletion targets by message ID to prevent accidental deletion when the list refreshes.
+- Upgraded subpages and confirmation dialogs with origin-anchored spring glass transitions.
+
+---
+
 ## v0.4.3.4 (2027-01-01)
 
 ### 简体中文
