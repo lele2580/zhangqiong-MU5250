@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 36 36">
+  <rect width="36" height="36" rx="10" fill="#0a78ee"/>
+  <g transform="translate(6 6)" stroke="#ffffff" fill="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M5.500 3.500h3.500a2 2 0 012 2V9a2 2 0 01-2 2H5.500a2 2 0 01-2-2V5.500a2 2 0 012-2zM15 3.500h3.500a2 2 0 012 2V9a2 2 0 01-2 2H15a2 2 0 01-2-2V5.500a2 2 0 012-2zM5.500 13H9a2 2 0 012 2v3.500a2 2 0 01-2 2H5.500a2 2 0 01-2-2V15a2 2 0 012-2zM15 13h3.500a2 2 0 012 2v3.500a2 2 0 01-2 2H15a2 2 0 01-2-2V15a2 2 0 012-2z" stroke="none" fill-rule="evenodd"/>
+  </g>
+</svg>

@@ -2,7 +2,7 @@
 
 掌穹为中兴 U60 Pro（MU5250）提供机身触控小屏、电脑和手机网页面板，以及 macOS / Windows 安装器。本页展示公开版 **0.4.3.6** 的界面。截图来自官网互动样机、安装器和插件的离线演示，界面里的网速、设备、短信和诊断记录为示例。
 
-[在线互动样机](https://u60.umdsgs.com) · [下载 30 秒横版](../assets/demo/zhangqiong-demo-landscape.mp4?raw=true) · [下载竖版](../assets/demo/zhangqiong-demo-portrait.mp4?raw=true) · [下载安装器](https://github.com/lele2580/zhangqiong-MU5250/releases/latest)
+[在线互动样机](https://u60.umdsgs.com) · [功能介绍与系统图标图鉴](guide.md) · [下载 30 秒横版](../assets/demo/zhangqiong-demo-landscape.mp4?raw=true) · [下载竖版](../assets/demo/zhangqiong-demo-portrait.mp4?raw=true) · [下载安装器](https://github.com/lele2580/zhangqiong-MU5250/releases/latest)
 
 ## 机身触控小屏
 
@@ -67,4 +67,4 @@
 | --- | --- |
 | [![安装器显示设备体检通过和原地安装选项](../assets/showcase/installer-check.jpg)](../assets/showcase/installer-check.jpg) | [![安装器显示剩余试用时间及确认或退回选项](../assets/showcase/installer-trial.jpg)](../assets/showcase/installer-trial.jpg) |
 
-想先体验触控和网页操作，可打开 [官网互动样机](https://u60.umdsgs.com)。准备装到设备上时，请先看 [安装步骤与授权说明](../README.md#下载与安装)。
+想先体验触控和网页操作，可打开 [官网互动样机](https://u60.umdsgs.com)；想逐一查看每个系统图标的含义、触控手势与详细操作，请看 [功能介绍与使用说明](guide.md)。准备装到设备上时，请先看 [安装步骤与授权说明](../README.md#下载与安装)。

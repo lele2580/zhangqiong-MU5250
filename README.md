@@ -11,6 +11,7 @@
 
   <p>
     <a href="https://u60.umdsgs.com">🌐 官网与在线样机 / Live Demo</a> ·
+    <a href="docs/guide.md">📖 使用说明与图标图鉴 / Guide</a> ·
     <a href="docs/showcase.md">🖼️ 界面图集 / Gallery</a> ·
     <a href="https://github.com/lele2580/zhangqiong-MU5250/releases">📦 下载安装器 / Downloads</a> ·
     <a href="CHANGELOG.md">📝 更新日志 / Changelog</a> ·
@@ -45,9 +46,9 @@
 
 [下载横版 · 16∶9](assets/demo/zhangqiong-demo-landscape.mp4?raw=true) · [下载竖版 · 9∶16](assets/demo/zhangqiong-demo-portrait.mp4?raw=true)
 
-### 界面展示
+### 界面展示与使用说明
 
-[查看完整功能与图集](docs/showcase.md)
+[📖 功能介绍、系统图标图鉴与使用说明](docs/guide.md) · [🖼️ 查看完整界面图集](docs/showcase.md) · [🌐 官网指南页](https://u60.umdsgs.com/guide.html)
 
 | 机身小屏 | 网页面板 |
 | --- | --- |
@@ -122,7 +123,7 @@
 
 ### 30-second walkthrough
 
-[Download landscape video · 16∶9](assets/demo/zhangqiong-demo-landscape.mp4?raw=true) · [Download portrait video · 9∶16](assets/demo/zhangqiong-demo-portrait.mp4?raw=true) · [Full interface gallery](docs/showcase.md)
+[Download landscape video · 16∶9](assets/demo/zhangqiong-demo-landscape.mp4?raw=true) · [Download portrait video · 9∶16](assets/demo/zhangqiong-demo-portrait.mp4?raw=true) · [User Guide & Icon Reference](docs/guide.en.md) · [Full interface gallery](docs/showcase.md)
 
 ### Key Features
 

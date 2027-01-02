@@ -10,6 +10,7 @@
 
   <p>
     <a href="https://u60.umdsgs.com">🌐 Official Site &amp; Live Demo</a> ·
+    <a href="docs/guide.en.md">📖 User Guide &amp; Icons</a> ·
     <a href="docs/showcase.md">🖼️ Interface Gallery</a> ·
     <a href="https://github.com/lele2580/zhangqiong-MU5250/releases">📦 Releases</a> ·
     <a href="CHANGELOG.md">📝 Changelog</a> ·
@@ -41,7 +42,7 @@ See brightness controls, connection diagnostics, QR-code Wi-Fi sharing, guest Wi
 | **Diagnostics** | **Installer** |
 | [![Connection diagnostics, QR sharing, and guest Wi-Fi](assets/showcase/screen-network.jpg)](docs/showcase.md#联网与排障) | [![Installer device checks and installation options](assets/showcase/installer-check.jpg)](docs/showcase.md#macos-和-windows-安装器) |
 
-[More screenshots, including themes, battery care, maintenance, speed tests, and health reports](docs/showcase.md)
+[📖 User Guide &amp; System Icon Reference](docs/guide.en.md) · [🖼️ More screenshots (themes, battery care, maintenance, plugins)](docs/showcase.md)
 
 ## Highlights
 
