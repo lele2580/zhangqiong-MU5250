@@ -1,6 +1,6 @@
 # ZhangQiong (MU5250) Feature Guide & User Manual
 
-> Version: **0.4.3.7** · [简体中文使用说明](guide.md) · [Interactive Demo & Web Guide](https://u60.umdsgs.com/guide.html) · [Interface Gallery](showcase.md) · [Back to README](../README.en.md)
+> Version: **0.4.3.7** · [简体中文使用说明](guide.md) · [Interactive Demo & Web Guide](https://u60.umdsgs.com/guide.html) · [Interface Gallery](showcase.en.md) · [Back to README](../README.en.md)
 
 This manual explains every system icon, status bar indicator, touch gesture, web dashboard panel, installation/upgrade flow, licensing rule, and recovery procedure for **ZhangQiong** on the **ZTE U60 Pro (MU5250)**.
 
@@ -85,7 +85,7 @@ Swipe down from the top edge of any main page to open Control Center; tap outsid
 | Icon | Name | Location | Description |
 | :---: | --- | --- | --- |
 | <img src="../assets/icons/dev.svg" width="28" height="28" alt="Guest Wi-Fi" /> | **Guest Wi-Fi** | Control 2×2 · Bottom-Right | Quickly toggle an isolated guest Wi-Fi network. |
-| <img src="../assets/icons/shield.svg" width="28" height="28" alt="Diagnostics" /> | **Diagnostics** | Control Page | Segmented `Device → Hotspot → Base Station` check, RAT mode, band lock, and QoS boost. |
+| <img src="../assets/icons/shield.svg" width="28" height="28" alt="Diagnostics" /> | **Diagnostics** | Control Page | Shows the `Phone → Hotspot → Cellular → Internet` path and opens Quick Check, Smart DNS, or Network Events, RAT mode, band lock, and QoS boost. |
 | <img src="../assets/icons/bolt.svg" width="28" height="28" alt="Power" /> | **Power & Battery** | Control Page | Battery level, current, battery/CPU thermals, 40–60% care bypass, and power-bank output. |
 | <img src="../assets/icons/usb.svg" width="28" height="28" alt="USB" /> | **USB Mode** | Control Page | Switch between Auto-share, Charge only, or ADB debugging and USB-C power direction. |
 | <img src="../assets/icons/msg.svg" width="28" height="28" alt="Messages" /> | **Messages** | Tools Page | Highlights latest OTP code; supports swipe-left delete, ID-verified delete, and Mark All Read. |
@@ -120,7 +120,7 @@ Connect to your U60 Pro Wi-Fi and open `http://192.168.0.1` on desktop or mobile
 
 - **Swipe down from top**: Open Control Center from any main tab.
 - **Swipe left/right or tap dock**: Switch smoothly between Home, Control, Tools, and Plugins.
-- **Tap left side of status bar**: Jump straight into Connection Diagnostics.
+- **Tap left side of status bar**: Open Diagnostics. Tap the DNS repair notice on the home screen to view progress.
 - **Double-tap while asleep**: Wake the screen when *Double-tap to wake* is enabled.
 - **Swipe up on lock screen**: Open PIN keypad if enabled; lock screen notifications keep SMS contents private until unlocked.
 - **Incoming SMS banner & swipe-left delete**: New incoming messages are detected by message ID and show a generic top banner; inbox supports swipe-left deletion, ID-verified detail deletion, and one-tap *Mark all read*.
@@ -150,6 +150,7 @@ Connect to your U60 Pro Wi-Fi and open `http://192.168.0.1` on desktop or mobile
 - **Wi-Fi Rescue SSH (`:2222`)**: Uses locally generated Ed25519 keys + host-key verification for cable-free recovery and redacted diagnostic export.
 - **Automatic Rollback**: Two consecutive boot failures automatically roll back to the previous version or stock UI.
 - **Pause & Revert / Full Uninstall**: Use the desktop installer to pause (keeps files & activation) or fully uninstall (restores stock UI and stock auto-update settings, then cleans up ZhangQiong files).
+- **Wi-Fi connects, but pages do not load?** Open Quick Check from Diagnostics on the device or Overview in the web panel to check the hotspot, cellular link, internet, and DNS separately. If only one phone is affected and all checks pass, review the Wi-Fi and private DNS settings on that phone. On the web panel, Smart DNS and Network Events are under Network.
 - **No signal after band locking?** Open *Control → Diagnostics → Custom Band Lock* (or Web *Cellular*) and reset to *All bands* and *5G/4G Auto*.
 - **Older devices can't see Wi-Fi?** Enable *2.4 GHz* under Web *Wireless*, disable *Band Steering*, or enable *Wi-Fi 5 Compatibility*.
 - **Installer cannot detect device?** Use a data-capable USB-C cable, close other ADB processes, and run the stock USB debugging wizard first on brand-new units.

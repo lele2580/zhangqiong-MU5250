@@ -1,14 +1,14 @@
 # 掌穹功能与界面展示
 
-掌穹为中兴 U60 Pro（MU5250）提供机身触控小屏、电脑和手机网页面板，以及 macOS / Windows 安装器。本页展示公开版 **0.4.3.6** 的界面。截图来自官网互动样机、安装器和插件的离线演示，界面里的网速、设备、短信和诊断记录为示例。
+掌穹为中兴 U60 Pro（MU5250）提供机身触控小屏、电脑和手机网页面板，以及 macOS / Windows 安装器。本页展示公开版 **0.4.3.7** 的界面。截图来自官网互动样机、安装器和插件的离线演示，界面里的网速、设备、短信和诊断记录为示例。
 
-[在线互动样机](https://u60.umdsgs.com) · [功能介绍与系统图标图鉴](guide.md) · [下载 30 秒横版](../assets/demo/zhangqiong-demo-landscape.mp4?raw=true) · [下载竖版](../assets/demo/zhangqiong-demo-portrait.mp4?raw=true) · [下载安装器](https://github.com/lele2580/zhangqiong-MU5250/releases/latest)
+[English gallery](showcase.en.md) · [在线互动样机](https://u60.umdsgs.com) · [功能介绍与系统图标图鉴](guide.md) · [下载 0.4.3.6 横版视频](../assets/demo/zhangqiong-demo-landscape.mp4?raw=true) · [下载 0.4.3.6 竖版视频](../assets/demo/zhangqiong-demo-portrait.mp4?raw=true) · [下载安装器](https://github.com/lele2580/zhangqiong-MU5250/releases/latest)
 
 ## 机身触控小屏
 
 在首页看上下行网速、本月流量、电量和在线设备。从顶部下拉进入控制中心，调亮度或切换常用设置。可在控制中心开启双击亮屏。极光、圆环、晨光、素夜四套主题可调通透度，圆环主题用环形进度显示实时下行速度。
 
-[![机身小屏的首页、控制中心和锁屏](../assets/showcase/screen-home.jpg)](../assets/showcase/screen-home.jpg)
+[![机身小屏的首页、DNS 修复提示和控制中心](../assets/showcase/screen-home.jpg)](../assets/showcase/screen-home.jpg)
 
 [![快捷控制、数据漫游确认与 Wi-Fi NFC 设置](../assets/showcase/screen-controls.jpg)](../assets/showcase/screen-controls.jpg)
 
@@ -17,10 +17,14 @@
 ## 联网与排障
 
 - **分享 Wi-Fi**。选择 2.4 GHz 或 5 GHz，让朋友扫码连接。支持 NFC 的手机也可以通过 NFC 一碰连加入网络。需要独立接入时，可以开启访客网络。
-- **稳网诊断**。沿「终端 → 热点 → 基站」查看连接状态，定位问题出在哪一段。在蜂窝详情中查看 RSRP、RSRQ 和 SINR 等信号指标。
+- **稳网诊断**。先沿「手机 → 热点 → 移动网 → 互联网」查看链路，再用「一键体检」分别检查热点服务、移动网络、互联网连接和域名解析。四层均正常时，体检页提供单机排查指引。
+- **DNS 智能容灾**。可由系统在运营商 DNS 异常时自动使用备用服务器，也能选择固定预设并测试可达性。
+- **最近网络事件**。点击首页修复提示可查看进度。点击历史事件可回看检测、切换和恢复的时间线。
 - **网络调节**。按需设置 5G / 4G 制式与频段，或选择标准吞吐、智能自动、始终低延迟三种网络优化模式。
 
-[![稳网诊断、扫码连网和访客网络页面](../assets/showcase/screen-network.jpg)](../assets/showcase/screen-network.jpg)
+[![稳网诊断、四层体检和 DNS 智能容灾](../assets/showcase/screen-network.jpg)](../assets/showcase/screen-network.jpg)
+
+[![最近网络事件、只读处理时间线和稳网诊断](../assets/showcase/screen-events.jpg)](../assets/showcase/screen-events.jpg)
 
 ## 电池、流量与短信
 
@@ -32,11 +36,11 @@
 
 ## 电脑和手机网页面板
 
-电脑适合查看实时曲线、蜂窝信号和网络拓扑。手机浏览器也能查看设备状态、管理 Wi-Fi、查询在线客户端和处理短信。主题与机身小屏同步。
+电脑适合查看实时曲线、蜂窝信号和网络拓扑。手机浏览器也能查看设备状态、管理 Wi-Fi、查询在线客户端和处理短信。主题与机身小屏同步。「概览」可运行网络体检，在「网络优化」查看 DNS 状态和只读事件详情。
 
 [![电脑和手机上的掌穹网页概览](../assets/showcase/web-overview.jpg)](../assets/showcase/web-overview.jpg)
 
-[![电脑上的无线配置与手机上的客户端列表](../assets/showcase/web-network.jpg)](../assets/showcase/web-network.jpg)
+[![电脑上的智能稳网设置与手机上的事件详情](../assets/showcase/web-network.jpg)](../assets/showcase/web-network.jpg)
 
 ## 主题、更新与维护
 

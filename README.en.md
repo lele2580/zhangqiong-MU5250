@@ -11,7 +11,7 @@
   <p>
     <a href="https://u60.umdsgs.com">🌐 Official Site &amp; Live Demo</a> ·
     <a href="docs/guide.en.md">📖 User Guide &amp; Icons</a> ·
-    <a href="docs/showcase.md">🖼️ Interface Gallery</a> ·
+    <a href="docs/showcase.en.md">🖼️ Interface Gallery</a> ·
     <a href="https://github.com/lele2580/zhangqiong-MU5250/releases">📦 Releases</a> ·
     <a href="CHANGELOG.md">📝 Changelog</a> ·
     <a href="https://github.com/lele2580/zhangqiong-MU5250/issues">💬 Issues</a>
@@ -26,9 +26,9 @@
 
 > **Note**: This repository hosts official documentation, release notes, issue tracking, and signed installer downloads for ZhangQiong. Source code is currently closed; please download binaries exclusively from [u60.umdsgs.com](https://u60.umdsgs.com) or [GitHub Releases](https://github.com/lele2580/zhangqiong-MU5250/releases).
 
-## 30-second walkthrough
+## 30-second walkthrough (0.4.3.6)
 
-See brightness controls, connection diagnostics, QR-code Wi-Fi sharing, guest Wi-Fi, connected devices, and the live speed ring. The video has Mandarin narration and Simplified Chinese subtitles.
+The 0.4.3.6 video shows brightness controls, Wi-Fi sharing, guest Wi-Fi, connected devices, and the speed ring. The 0.4.3.7 gallery below shows the current diagnostics. The video has Mandarin narration and Simplified Chinese subtitles.
 
 [![ZhangQiong walkthrough cover. Open the landscape video.](assets/demo/cover.jpg)](assets/demo/zhangqiong-demo-landscape.mp4)
 
@@ -38,11 +38,11 @@ See brightness controls, connection diagnostics, QR-code Wi-Fi sharing, guest Wi
 
 | Touch screen | Web dashboard |
 | --- | --- |
-| [![Home screen, Control Center, and lock screen](assets/showcase/screen-home.jpg)](docs/showcase.md#机身触控小屏) | [![Desktop and mobile dashboard](assets/showcase/web-overview.jpg)](docs/showcase.md#电脑和手机网页面板) |
+| [![Home screen, DNS repair notice, and Control Center](assets/showcase/screen-home.jpg)](docs/showcase.en.md#device-touchscreen) | [![Desktop and mobile dashboard](assets/showcase/web-overview.jpg)](docs/showcase.en.md#desktop-and-mobile-web-panels) |
 | **Diagnostics** | **Installer** |
-| [![Connection diagnostics, QR sharing, and guest Wi-Fi](assets/showcase/screen-network.jpg)](docs/showcase.md#联网与排障) | [![Installer device checks and installation options](assets/showcase/installer-check.jpg)](docs/showcase.md#macos-和-windows-安装器) |
+| [![Diagnostics, four-layer check, and Smart DNS](assets/showcase/screen-network.jpg)](docs/showcase.en.md#connection-diagnostics) | [![Installer device checks and installation options](assets/showcase/installer-check.jpg)](docs/showcase.en.md#macos-and-windows-installer) |
 
-[📖 User Guide &amp; System Icon Reference](docs/guide.en.md) · [🖼️ More screenshots (themes, battery care, maintenance, plugins)](docs/showcase.md)
+[📖 User Guide &amp; System Icon Reference](docs/guide.en.md) · [🖼️ More screenshots (themes, battery care, maintenance, plugins)](docs/showcase.en.md)
 
 ## Highlights
 
@@ -50,7 +50,7 @@ See brightness controls, connection diagnostics, QR-code Wi-Fi sharing, guest Wi
 - **Brand-New Stock U60 Pro Support**: Built-in official ADB binaries and two-stage USB debugging unlock (supporting both earlier direct-enable firmware and newer B31 encrypted backup/restore firmware) with automatic local stock backup preservation.
 - **Non-Destructive A/B Slot In-Place Install**: Never flashes read-only partitions. Automatically backs up and disables silent vendor OTA updates, deploys an Ed25519-only Wi-Fi Rescue SSH channel (`:2222`), and begins with a 10-minute safe trial before persisting.
 - **Offline Package + Cloud Update Checker & Lossless Upgrade**: Ships with a signed offline package, automatically checks for newer signed cloud versions, and upgrades existing devices losslessly with a 60-second health check and automatic rollback on failure.
-- **Rich Router Experience**: 4 glassmorphic themes with translucency tuning, 5G/4G band locking, carrier & RSRP/RSRQ/SINR telemetry, connection diagnostics, low-latency QoS, 40–60% battery bypass care, SMS OTP copy & optional forwarding, and monthly data ledger.
+- **Rich Router Experience**: 4 glassmorphic themes with translucency tuning, 5G/4G band locking, carrier & RSRP/RSRQ/SINR telemetry, four-layer network checks, automatic DNS failover, read-only network event timelines, low-latency QoS, 40–60% battery bypass care, SMS OTP copy & optional forwarding, and monthly data ledger.
 
 ## Downloads
 

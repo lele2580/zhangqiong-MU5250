@@ -38,11 +38,11 @@
 - **在线互动样机**：无需安装，直接访问 [https://u60.umdsgs.com](https://u60.umdsgs.com) 即可在浏览器中点按体验小屏与网页界面。
 - **开箱即用**：安装器内置官方跨平台 ADB 工具与已签名的离线刷机包，全新原厂 U60 Pro 插线即可按向导完成开启调试、设备体检、安全试用与一键安装。
 
-### 30 秒上手演示
+### 30 秒上手演示（0.4.3.6）
 
-跟着中文旁白查看机身小屏和网页面板的日常操作，包括下拉调亮度、连接诊断、扫码联网、访客网络和圆环网速显示。
+跟着中文旁白查看机身小屏和网页面板的日常操作，包括下拉调亮度、扫码联网、访客网络和圆环网速显示。新版稳网诊断请看下方 0.4.3.7 图集和互动样机。
 
-[![掌穹界面演示封面，点击打开横版视频](assets/demo/cover.jpg)](assets/demo/zhangqiong-demo-landscape.mp4)
+[![掌穹小屏样机封面，点击打开 0.4.3.6 横版视频](assets/demo/cover.jpg)](assets/demo/zhangqiong-demo-landscape.mp4)
 
 [下载横版 · 16∶9](assets/demo/zhangqiong-demo-landscape.mp4?raw=true) · [下载竖版 · 9∶16](assets/demo/zhangqiong-demo-portrait.mp4?raw=true)
 
@@ -52,15 +52,15 @@
 
 | 机身小屏 | 网页面板 |
 | --- | --- |
-| [![小屏首页、控制中心和锁屏](assets/showcase/screen-home.jpg)](docs/showcase.md#机身触控小屏) | [![电脑和手机网页面板](assets/showcase/web-overview.jpg)](docs/showcase.md#电脑和手机网页面板) |
+| [![小屏首页、DNS 修复提示和控制中心](assets/showcase/screen-home.jpg)](docs/showcase.md#机身触控小屏) | [![电脑和手机网页面板](assets/showcase/web-overview.jpg)](docs/showcase.md#电脑和手机网页面板) |
 | **联网诊断** | **电脑安装器** |
-| [![稳网诊断、扫码连网和访客网络](assets/showcase/screen-network.jpg)](docs/showcase.md#联网与排障) | [![安装器设备体检和安装选项](assets/showcase/installer-check.jpg)](docs/showcase.md#macos-和-windows-安装器) |
+| [![稳网诊断、四层体检和 DNS 容灾](assets/showcase/screen-network.jpg)](docs/showcase.md#联网与排障) | [![安装器设备体检和安装选项](assets/showcase/installer-check.jpg)](docs/showcase.md#macos-和-windows-安装器) |
 
 ### 核心特性
 
 #### 1. 统一的触控小屏与网页面板
 - **四套高质感主题与通透度调节**：小屏与 `192.168.0.1` 电脑/手机网页面板视觉统一、实时联动切换，配套定制开机动画与关机充电画面。
-- **蜂窝与网络控制**：5G/4G 频段锁定、NR/LTE 载波与信号参数（RSRP/RSRQ/SINR）实时监控、稳网分段诊断、三档低延迟 / 吞吐优化。
+- **蜂窝与网络控制**：5G/4G 频段锁定、NR/LTE 载波与信号参数（RSRP/RSRQ/SINR）实时监控、智能稳网、四层网络体检、DNS 自动容灾、只读事件时间线和三档网络优化。
 - **供电与电池养护**：40–60% 电池养护直供模式、充电宝反向供电切换、USB 模式与温度状态监控。
 - **短信与流量账本**：验证码一键复制、短信转发（支持 Telegram / Bark / 企业微信 / 飞书等，默认关闭）、月度流量限额与定日清零。
 
@@ -129,7 +129,7 @@
 
 #### 1. Unified Touch UI & Web Dashboard
 - **4 Glassmorphic Themes & Adjustable Translucency**: Synchronized across the device touch screen and the `192.168.0.1` web UI (desktop & mobile), with custom boot and power-off charging animations.
-- **Cellular & Network Tools**: 5G NR / 4G LTE band locking, real-time carrier & signal telemetry (RSRP / RSRQ / SINR), segmented connection diagnostics, and low-latency / throughput QoS profiles.
+- **Cellular & Network Tools**: 5G NR / 4G LTE band locking, real-time carrier & signal telemetry (RSRP / RSRQ / SINR), four-layer network checks, automatic DNS failover, read-only event timelines, and low-latency / throughput QoS profiles.
 - **Battery Care & Power Management**: 40–60% battery preservation bypass mode, power-bank reverse charging toggle, USB mode control, and thermal monitoring.
 - **SMS & Data Ledger**: One-tap OTP copy, optional SMS forwarding (Telegram, Bark, WeCom, Feishu — disabled by default), monthly data cap and auto-reset.
 
