@@ -1,5 +1,23 @@
 # 更新日志 / Changelog
 
+## v0.4.3.9 (2027-01-02)
+
+### 简体中文
+
+- **控制中心一键省电模式**：中排第 1 枚升级为翡翠绿叶片「一键省电模式」，开启后同步切换 CPU 节能调频、压低屏幕亮度并将自动熄屏设为 15 秒（不影响 5G 联网）；关闭后精准还原原有 CPU 策略、亮度与熄屏时长，并与网页端 CPU 策略实时同步。
+- **反向供电体验与一键切回正向**：反向给其他设备供电时，状态栏与供电页显示琥珀色向上箭头（不再误显充电闪电），控制中心中排第 4 枚变为琥珀色「切回正向充电」一键入口，网页面板同步显示「反向供电中」。
+- **电池养护直供真实生效态**：仅接外接电源且开启时实心蓝亮，拔线预设时显示细蓝环，避免未插电或反充时误导常亮。
+- **全屏按钮、热区与诊断修复**：修复控制页访客网络及未插线 USB 卡片无响应；双击亮屏改为纯二态开关；补充移动数据忙态防护与 6 项硬件错误中文提示；修复稳网诊断链路图在 Wi-Fi 关闭时的节点着色偏差；消除极光/素夜两处像素重叠并扩大验证码查看热区。
+
+### English
+
+- **One-Tap Power Saver in Control Center**: Replaced the first middle-row button with an emerald-green Power Saver toggle that switches CPU to powersave, dims brightness, and sets 15 s auto-off (keeping 5G online), cleanly restoring previous settings when turned off and staying synced with the Web Console CPU policy.
+- **Improved Reverse Charging UI & One-Tap Switch**: Shows an amber upward arrow in the status bar and power page while reverse-powering, turns the fourth middle-row Control Center button into an amber one-tap switch back to forward charging, and reports reverse charging accurately in the Web Console.
+- **Accurate Battery Care State**: Lights solid blue only when plugged in and active, showing a subtle blue ring when armed unplugged.
+- **Control & Diagnostics Fixes**: Fixed unresponsive Guest Wi-Fi and unplugged USB tiles on the Control page, made double-tap wake a clean 2-state toggle, added busy guards for mobile data and localized hardware error messages, fixed Diagnostics link map highlighting when Wi-Fi is off, resolved minor overlaps in Aurora/Ink skins, and enlarged the OTP view tap target.
+
+---
+
 ## v0.4.3.8 (2027-01-02)
 
 ### 中文

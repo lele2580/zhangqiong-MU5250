@@ -34,10 +34,10 @@ This manual explains every system icon, status bar indicator, touch gesture, web
 | # | Element | Meaning & Interaction |
 | --- | --- | --- |
 | 1 | **4-bar Cellular Signal** | Lit bars show current cellular strength (0–4). |
-| 2 | **Network Type & Band** | Shows `5G`, `5G+`, or `4G` plus primary band (e.g., `n41`, `n78`). Accent color = online, green = network boost active, amber = weak/offline/no SIM. **Tap the left status area to jump straight to Connection Diagnostics.** |
+| 2 | **Network Type & Band** | Shows `5G`, `5G+`, or `4G` plus primary band (e.g., `n41`, `n78`). Accent color = online, green = **5G-A** active, amber = weak/offline/no SIM. **Tap the left status area to jump straight to Connection Diagnostics.** |
 | 3 | **Clock** | Auto-synced 24-hour clock (`HH:MM`). |
-| 4 | **Green Lightning Bolt** | External power connected (charging or Battery Care bypass active). Hidden on battery power. |
-| 5 | **Battery Pill & Number** | Remaining battery percentage (`0–100`) with proportional fill. |
+| 4 | **Power Direction Indicator** | **Green bolt** = external power connected (charging or Battery Care bypass); **amber up-arrow** = reverse charging another device; hidden on battery. |
+| 5 | **Battery Pill & Number** | Remaining battery percentage (`0–100`, or `—` when unavailable) with proportional fill. |
 
 ---
 
@@ -61,16 +61,16 @@ Swipe down from the top edge of any main page to open Control Center; tap outsid
 
 | Icon | Name | Position | Meaning & Action |
 | :---: | --- | --- | --- |
-| <img src="../assets/icons/wifi.svg" width="28" height="28" alt="Wi-Fi" /> | **Wi-Fi Hotspot** | 2×2 · Top-Left | Toggle the router Wi-Fi hotspot on/off. |
+| <img src="../assets/icons/wifi.svg" width="28" height="28" alt="Wi-Fi" /> | **Wi-Fi Hotspot** | 2×2 · Top-Left | Toggle the router Wi-Fi hotspot (with confirmation dialog to prevent accidental disconnects). |
 | <img src="../assets/icons/tower.svg" width="28" height="28" alt="Mobile Data" /> | **Mobile Data** | 2×2 · Top-Right | Toggle cellular data connectivity on/off. |
 | <img src="../assets/icons/nfc.svg" width="28" height="28" alt="NFC Quick Connect" /> | **NFC Quick Connect** | 2×2 · Bottom-Left | Tap an NFC-enabled phone against the router to join Wi-Fi without typing a password. |
 | <img src="../assets/icons/roam.svg" width="28" height="28" alt="Data Roaming" /> | **Data Roaming** | 2×2 · Bottom-Right | Toggle roaming data. **Shows a confirmation dialog before enabling** to prevent accidental roaming charges. |
 | <img src="../assets/icons/sun.svg" width="28" height="28" alt="Brightness" /> | **Screen Brightness** | Vertical Slider · Left | Drag up/down to adjust screen backlight brightness (displays live `%` while dragging). |
 | <img src="../assets/icons/eye.svg" width="28" height="28" alt="Glass Density" /> | **Glass Translucency** | Vertical Slider · Right | Drag up/down to tune glass opacity (Clear ↔ Dense), synced with the web dashboard. |
-| <img src="../assets/icons/moon.svg" width="28" height="28" alt="Screen Off" /> | **Sleep Now** | Middle Row · #1 | Turns off the display immediately to save power (also locks if a PIN is set). |
-| <img src="../assets/icons/doubleTap.svg" width="28" height="28" alt="Double-tap to wake" /> | **Double-tap to Wake** | Middle Row · #2 | Allows waking the screen by double-tapping while asleep (also configurable in Theme settings). |
-| <img src="../assets/icons/lock.svg" width="28" height="28" alt="Lock Screen" /> | **Lock Now** | Middle Row · #3 | Immediately locks the screen to protect SMS messages and settings. |
-| <img src="../assets/icons/bolt.svg" width="28" height="28" alt="Battery Care" /> | **Battery Care Bypass** | Middle Row · #4 | Enables 40–60% battery preservation bypass when plugged in for long periods. |
+| <img src="../assets/icons/leaf.svg" width="28" height="28" alt="Power Saver" /> | **Power Saver** | Middle Row · #1 | Lit green when active: switches CPU to powersave, dims brightness, and sets 15 s auto-off (keeps 5G online); tapping again restores previous settings. |
+| <img src="../assets/icons/doubleTap.svg" width="28" height="28" alt="Double-tap to wake" /> | **Double-tap to Wake** | Middle Row · #2 | Binary toggle for waking the screen by double-tapping while asleep. |
+| <img src="../assets/icons/lock.svg" width="28" height="28" alt="Sleep / Lock Now" /> | **Sleep / Lock Now** | Middle Row · #3 | Turns off the display immediately (and locks the screen if a PIN is configured). |
+| <img src="../assets/icons/bolt.svg" width="28" height="28" alt="Battery Care / Switch to Charge" /> | **Battery Care / Reverse Swap** | Middle Row · #4 | Toggles 40–60% Battery Care bypass (solid blue when active on power, blue ring when armed on battery). During reverse charging it turns into an amber up-arrow: tap once to switch back to charging this device. |
 | <img src="../assets/icons/language.svg" width="28" height="28" alt="Language" /> | **Language** | Lower Card · Left | Instantly switches UI language between Simplified Chinese and English. |
 | <img src="../assets/icons/timer.svg" width="28" height="28" alt="Auto-off" /> | **Auto-off Timer** | Lower Card · Right | Cycles screen auto-off timeout: `15 s → 30 s → 60 s → 2 min → Never`. |
 | <img src="../assets/icons/msg.svg" width="28" height="28" alt="Notification Card" /> | **Notification Card** | Bottom Card | Green bubble = unread SMS alert; blue shield = system/network alert. Tap to open. |
