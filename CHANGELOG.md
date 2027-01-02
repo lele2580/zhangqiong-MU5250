@@ -1,5 +1,23 @@
 # 更新日志 / Changelog
 
+## v0.4.3.8 (2027-01-02)
+
+### 中文
+
+- 重拨或切换网络后及时结束旧网络的临时 DNS 修复，清理受管配置并恢复运营商解析。
+- 切到次选备用 DNS 后，同步显示实际生效的上游；当前备用 DNS 恢复时及时清除旧告警。
+- 后台异常退出重启时先清理残留的受管 DNS 配置与事务文件，确保从原厂状态干净对账。
+- 修复空闲监测的状态与待机原因不一致。
+- 修复手机网页从网络体检跳到 DNS 设置时，卡片标题被导航栏遮挡的问题。
+
+### English
+
+- Clear temporary DNS from the prior network after redialing or changing networks and return to operator DNS.
+- Show the active resolver after secondary failover and clear stale warnings when the current backup resolver recovers.
+- Clean leftover managed DNS config and transaction files before restarting an unexpectedly exited backend.
+- Keep idle monitoring status in sync with its standby reason.
+- Keep the DNS settings card title visible when opening it from Network Check on mobile.
+
 ## v0.4.3.7 (2027-01-02)
 
 ### 简体中文

@@ -1,6 +1,6 @@
 # ZhangQiong (MU5250) Feature Guide & User Manual
 
-> Version: **0.4.3.7** · [简体中文使用说明](guide.md) · [Interactive Demo & Web Guide](https://u60.umdsgs.com/guide.html) · [Interface Gallery](showcase.en.md) · [Back to README](../README.en.md)
+> Version: **0.4.3.8** · [简体中文使用说明](guide.md) · [Interactive Demo & Web Guide](https://u60.umdsgs.com/guide.html) · [Interface Gallery](showcase.en.md) · [Back to README](../README.en.md)
 
 This manual explains every system icon, status bar indicator, touch gesture, web dashboard panel, installation/upgrade flow, licensing rule, and recovery procedure for **ZhangQiong** on the **ZTE U60 Pro (MU5250)**.
 
