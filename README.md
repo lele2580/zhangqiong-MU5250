@@ -78,8 +78,8 @@
 
 | 平台 | 文件名 | 说明 |
 | --- | --- | --- |
-| **macOS**（Apple Silicon & Intel 通用） | `zhangqiong-0.4.3.6-mac.zip` | 解压后双击 `掌穹安装器.app` |
-| **Windows**（64 位 x64） | `zhangqiong-0.4.3.6-windows.zip` | 解压后双击 `掌穹安装器.exe` |
+| **macOS**（Apple Silicon & Intel 通用） | `zhangqiong-0.4.3.7-mac.zip` | 解压后双击 `掌穹安装器.app` |
+| **Windows**（64 位 x64） | `zhangqiong-0.4.3.7-windows.zip` | 解压后双击 `掌穹安装器.exe` |
 | **校验文件** | `SHA256SUMS` | 下载后核对文件 SHA-256 哈希值 |
 
 #### 快速上手步骤
@@ -147,8 +147,8 @@ Download the latest release from **[GitHub Releases](https://github.com/lele2580
 
 | Platform | Package | Usage |
 | --- | --- | --- |
-| **macOS** (Universal: Apple Silicon & Intel) | `zhangqiong-0.4.3.6-mac.zip` | Unzip and double-click `掌穹安装器.app` |
-| **Windows** (64-bit x64) | `zhangqiong-0.4.3.6-windows.zip` | Unzip and run `掌穹安装器.exe` |
+| **macOS** (Universal: Apple Silicon & Intel) | `zhangqiong-0.4.3.7-mac.zip` | Unzip and double-click `掌穹安装器.app` |
+| **Windows** (64-bit x64) | `zhangqiong-0.4.3.7-windows.zip` | Unzip and run `掌穹安装器.exe` |
 | **Checksums** | `SHA256SUMS` | Verify file integrity via SHA-256 |
 
 #### Steps

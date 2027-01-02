@@ -1,6 +1,6 @@
 # 掌穹（MU5250）功能介绍与使用说明
 
-> 适用版本：**0.4.3.6** · [English Guide](guide.en.md) · [在线互动样机与网页版说明书](https://u60.umdsgs.com/guide.html) · [界面图集](showcase.md) · [返回主页](../README.md)
+> 适用版本：**0.4.3.7** · [English Guide](guide.en.md) · [在线互动样机与网页版说明书](https://u60.umdsgs.com/guide.html) · [界面图集](showcase.md) · [返回主页](../README.md)
 
 本手册涵盖中兴 U60 Pro（MU5250）掌穹系统的**全套图标图鉴**、**小屏触控手势**、**核心功能模块**、**安装与无损升级流程**、**试用与激活规则**以及**救援与排障方法**。
 

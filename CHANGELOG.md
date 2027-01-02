@@ -1,5 +1,23 @@
 # 更新日志 / Changelog
 
+## v0.4.3.7 (2027-01-02)
+
+### 简体中文
+- **智能稳网与 DNS 自动容灾**：新增专用 DNS 健康探测器与省电型自动容灾状态机；运营商 DNS 连续超时或间歇丢包时自动切入阿里+腾讯等公共 DNS 备援，支持健康运营商上游保留、双重预检原子切换、失败回滚与运营商恢复后自动回切，同时不干扰外部 53 端口重定向规则。
+- **四层一键网络体检**：小屏与网页面板同步提供热点服务、移动网络、互联网连接与域名解析四层逐项体检及真实联网复检，附带客户端单机排查指引。
+- **最近网络事件与逐秒处理时间线**：将每次异常与自愈聚合为可点击卡片，点进查看完整逐秒处理步骤与实时进展（支持有界 50 条历史与独立每日统计），四套小屏主题与网页端共享同一事件源。
+- **稳网诊断重构与本机受控解析兜底**：小屏四套主题首页新增异常直达提示与入口，稳网诊断主页整合网络体检、DNS 智能容灾与最近网络事件三个独立子页；在线更新、授权同步与短信转发在运营商 DNS 故障时增加受控解析兜底。
+- **配套插件升级（`0.6.4`）**：健康报告（`u60-health`）复用后台智能稳网摘要，消除重复公网探测，并改为动态读取小屏插件注册表。
+
+### English
+- **Smart Net & Automatic DNS Failover**: Added a dedicated DNS health prober and power-aware automatic failover state machine. When carrier DNS times out or suffers intermittent loss, it fails over to resilient public DNS presets (such as AliDNS + DNSPod) with dual pre-flight verification, atomic reload, rollback on failure, automatic return once carrier DNS recovers, and safe coexistence with external port-53 redirects.
+- **4-Layer One-Tap Network Checkup**: Unified on-screen and Web Console diagnostics covering Hotspot, Cellular, Internet connectivity, and DNS resolution with real connectivity verification and per-device troubleshooting guidance.
+- **Recent Network Events & Second-by-Second Timeline**: Groups each incident into a clickable card with live and historical step-by-step timelines (50-event bounded history + independent daily statistics), synchronized across all four touch-screen themes and the Web Console.
+- **Refreshed Diagnostics & Controlled Local DNS Fallback**: Added home-screen anomaly pills and direct actions across all four themes, reorganized Diagnostics into dedicated Checkup, Smart DNS Failover, and Recent Events subpages, and added controlled fallback DNS resolution for OTA updates, license sync, and SMS forwarding.
+- **Companion Plugins (`0.6.4`)**: Upgraded `u60-health` to consume the backend Smart Net summary, eliminating duplicate public probes and reading screen plugin registrations dynamically.
+
+---
+
 ## v0.4.3.6 (2027-01-01)
 
 ### 简体中文

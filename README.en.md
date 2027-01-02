@@ -56,8 +56,8 @@ See brightness controls, connection diagnostics, QR-code Wi-Fi sharing, guest Wi
 
 Get the latest installer from **[GitHub Releases](https://github.com/lele2580/zhangqiong-MU5250/releases)**:
 
-- **macOS (Apple Silicon & Intel Universal)**: `zhangqiong-0.4.3.6-mac.zip`
-- **Windows (x64)**: `zhangqiong-0.4.3.6-windows.zip`
+- **macOS (Apple Silicon & Intel Universal)**: `zhangqiong-0.4.3.7-mac.zip`
+- **Windows (x64)**: `zhangqiong-0.4.3.7-windows.zip`
 - **Integrity Checksums**: `SHA256SUMS`
 
 ### Verify Checksums
@@ -67,7 +67,7 @@ Get the latest installer from **[GitHub Releases](https://github.com/lele2580/zh
 shasum -a 256 -c SHA256SUMS
 
 # Windows (PowerShell)
-Get-FileHash .\zhangqiong-0.4.3.6-windows.zip -Algorithm SHA256
+Get-FileHash .\zhangqiong-0.4.3.7-windows.zip -Algorithm SHA256
 ```
 
 ### First-Run OS Prompts
